@@ -1,0 +1,101 @@
+Order ID,Product ID,Category,Sub-Category,Region,State,Sales,Quantity,Discount,Profit
+CA-1000,P-0,Technology,Phones,South,New York,1570.4,5,0.2,156.67
+CA-1001,P-1,Technology,Machines,South,Washington,1222.17,8,0.2,-183.53
+CA-1002,P-2,Office Supplies,Paper,West,Texas,404.56,5,0.0,43.39
+CA-1003,P-3,Office Supplies,Binders,Central,California,617.9,3,0.3,211.39
+CA-1004,P-4,Furniture,Bookcases,East,New York,1376.6,9,0.2,-189.39
+CA-1005,P-5,Furniture,Tables,West,Texas,644.0,5,0.1,347.39
+CA-1006,P-6,Technology,Machines,Central,Washington,1674.73,3,0.1,112.85
+CA-1007,P-7,Office Supplies,Paper,West,Illinois,455.49,4,0.1,-174.95
+CA-1008,P-8,Office Supplies,Paper,Central,Texas,820.54,4,0.1,381.82
+CA-1009,P-9,Technology,Accessories,South,Florida,138.19,8,0.0,110.94
+CA-1010,P-10,Office Supplies,Storage,East,Texas,1932.25,9,0.0,441.76
+CA-1011,P-11,Furniture,Chairs,South,California,1555.88,8,0.3,-188.74
+CA-1012,P-12,Technology,Phones,Central,New York,1590.84,5,0.1,86.77
+CA-1013,P-13,Furniture,Bookcases,East,Florida,695.25,7,0.2,335.07
+CA-1014,P-14,Furniture,Bookcases,Central,Illinois,1780.06,1,0.2,-104.32
+CA-1015,P-15,Office Supplies,Storage,East,Washington,1144.49,7,0.2,218.19
+CA-1016,P-16,Technology,Accessories,West,Florida,260.39,7,0.0,51.48
+CA-1017,P-17,Office Supplies,Binders,South,Washington,1102.69,4,0.0,-138.42
+CA-1018,P-18,Technology,Machines,West,Florida,1862.91,9,0.0,497.17
+CA-1019,P-19,Office Supplies,Paper,South,Texas,288.07,9,0.2,525.46
+CA-1020,P-20,Furniture,Chairs,South,Illinois,51.01,9,0.2,-194.44
+CA-1021,P-21,Technology,Phones,West,Washington,1400.25,8,0.2,-65.37
+CA-1022,P-22,Furniture,Chairs,West,California,545.14,7,0.1,369.82
+CA-1023,P-23,Furniture,Chairs,Central,California,570.22,2,0.1,128.83
+CA-1024,P-24,Technology,Phones,Central,California,1286.99,2,0.0,191.56
+CA-1025,P-25,Office Supplies,Storage,Central,New York,770.83,1,0.2,442.51
+CA-1026,P-26,Furniture,Tables,West,Illinois,1094.76,1,0.0,56.62
+CA-1027,P-27,Office Supplies,Binders,South,Florida,685.62,4,0.2,368.92
+CA-1028,P-28,Technology,Machines,Central,Florida,1884.02,8,0.3,214.2
+CA-1029,P-29,Furniture,Bookcases,Central,California,271.27,7,0.2,501.87
+CA-1030,P-30,Technology,Machines,Central,Texas,1965.23,4,0.3,8.66
+CA-1031,P-31,Furniture,Tables,Central,Washington,1805.82,7,0.0,23.1
+CA-1032,P-32,Technology,Machines,Central,Illinois,1570.76,8,0.3,-132.69
+CA-1033,P-33,Office Supplies,Paper,South,Illinois,1883.26,9,0.0,27.14
+CA-1034,P-34,Office Supplies,Paper,West,Illinois,924.43,9,0.3,369.74
+CA-1035,P-35,Furniture,Tables,East,Florida,764.61,8,0.2,376.75
+CA-1036,P-36,Furniture,Bookcases,South,Illinois,567.14,6,0.1,114.48
+CA-1037,P-37,Office Supplies,Storage,South,Texas,732.65,1,0.3,335.14
+CA-1038,P-38,Furniture,Chairs,Central,Washington,1023.43,4,0.2,414.84
+CA-1039,P-39,Furniture,Tables,East,Illinois,1833.99,3,0.3,-187.63
+CA-1040,P-40,Furniture,Chairs,West,Washington,1165.97,1,0.3,35.56
+CA-1041,P-41,Furniture,Bookcases,East,New York,380.51,9,0.1,548.92
+CA-1042,P-42,Office Supplies,Storage,Central,Illinois,239.49,6,0.2,-87.93
+CA-1043,P-43,Technology,Accessories,West,Texas,1494.5,1,0.0,361.99
+CA-1044,P-44,Technology,Phones,West,Texas,1629.72,9,0.3,530.59
+CA-1045,P-45,Office Supplies,Storage,East,Florida,1606.68,1,0.3,361.57
+CA-1046,P-46,Office Supplies,Storage,South,Florida,1178.79,7,0.2,-171.25
+CA-1047,P-47,Furniture,Tables,South,Illinois,608.76,6,0.0,-170.12
+CA-1048,P-48,Office Supplies,Storage,West,New York,297.77,1,0.3,415.99
+CA-1049,P-49,Furniture,Bookcases,Central,Illinois,150.78,4,0.1,232.51
+CA-1050,P-50,Technology,Phones,West,Florida,1443.46,3,0.0,119.06
+CA-1051,P-51,Technology,Accessories,South,Texas,99.43,5,0.1,468.78
+CA-1052,P-52,Furniture,Chairs,East,Texas,1834.67,2,0.3,239.38
+CA-1053,P-53,Furniture,Chairs,East,California,1911.99,7,0.3,243.48
+CA-1054,P-54,Office Supplies,Binders,South,New York,533.08,3,0.0,-103.87
+CA-1055,P-55,Furniture,Tables,Central,Washington,233.61,4,0.0,179.34
+CA-1056,P-56,Office Supplies,Paper,Central,Washington,973.27,1,0.1,147.08
+CA-1057,P-57,Technology,Accessories,West,Illinois,1288.43,2,0.3,99.69
+CA-1058,P-58,Office Supplies,Storage,West,California,1101.79,4,0.3,-143.55
+CA-1059,P-59,Technology,Accessories,East,Florida,1192.26,4,0.3,341.73
+CA-1060,P-60,Technology,Phones,East,Washington,1113.95,5,0.3,108.88
+CA-1061,P-61,Furniture,Tables,South,Florida,584.22,2,0.0,-124.45
+CA-1062,P-62,Technology,Machines,East,Texas,672.0,2,0.2,25.48
+CA-1063,P-63,Office Supplies,Binders,West,Washington,1876.46,8,0.3,134.36
+CA-1064,P-64,Furniture,Chairs,Central,Texas,875.77,8,0.3,260.74
+CA-1065,P-65,Technology,Accessories,East,Illinois,1145.64,1,0.2,400.7
+CA-1066,P-66,Furniture,Bookcases,East,Illinois,1809.98,4,0.3,111.69
+CA-1067,P-67,Furniture,Bookcases,South,California,154.3,9,0.2,-126.97
+CA-1068,P-68,Technology,Accessories,South,Florida,1168.2,5,0.0,34.57
+CA-1069,P-69,Furniture,Bookcases,East,Florida,1895.08,9,0.2,-127.04
+CA-1070,P-70,Office Supplies,Paper,South,Illinois,1121.58,5,0.2,510.16
+CA-1071,P-71,Technology,Machines,West,Florida,1391.66,1,0.0,470.78
+CA-1072,P-72,Office Supplies,Binders,Central,Texas,823.47,2,0.0,210.66
+CA-1073,P-73,Office Supplies,Storage,Central,Washington,772.75,4,0.0,557.8
+CA-1074,P-74,Furniture,Chairs,Central,Florida,783.71,3,0.0,102.39
+CA-1075,P-75,Technology,Machines,West,Texas,693.99,3,0.0,-190.92
+CA-1076,P-76,Office Supplies,Paper,Central,Florida,1546.03,9,0.2,396.84
+CA-1077,P-77,Furniture,Tables,East,Florida,607.14,8,0.0,-21.12
+CA-1078,P-78,Office Supplies,Paper,Central,Washington,1941.26,5,0.3,222.16
+CA-1079,P-79,Technology,Phones,Central,New York,1406.05,9,0.1,-67.03
+CA-1080,P-80,Furniture,Tables,South,California,1273.74,6,0.2,520.93
+CA-1081,P-81,Furniture,Bookcases,Central,Texas,1903.3,8,0.1,164.53
+CA-1082,P-82,Furniture,Tables,Central,Florida,954.21,2,0.3,-137.81
+CA-1083,P-83,Furniture,Bookcases,West,California,595.54,5,0.3,282.23
+CA-1084,P-84,Furniture,Chairs,West,New York,1653.95,2,0.2,380.58
+CA-1085,P-85,Technology,Phones,West,Texas,1868.82,2,0.2,-163.83
+CA-1086,P-86,Technology,Phones,West,California,986.72,1,0.2,275.3
+CA-1087,P-87,Technology,Phones,West,New York,1692.13,1,0.1,-170.54
+CA-1088,P-88,Technology,Phones,East,Illinois,1398.84,5,0.2,399.93
+CA-1089,P-89,Technology,Phones,South,Washington,1465.94,3,0.0,-7.13
+CA-1090,P-90,Furniture,Tables,East,New York,585.73,4,0.1,502.58
+CA-1091,P-91,Office Supplies,Storage,Central,Texas,1021.42,6,0.1,465.1
+CA-1092,P-92,Office Supplies,Binders,West,Florida,1143.83,9,0.0,-92.79
+CA-1093,P-93,Technology,Machines,South,Washington,1259.6,2,0.2,-29.63
+CA-1094,P-94,Office Supplies,Paper,West,Texas,1200.34,3,0.2,381.12
+CA-1095,P-95,Furniture,Tables,East,Florida,631.02,3,0.0,559.62
+CA-1096,P-96,Office Supplies,Binders,West,California,553.58,8,0.0,584.03
+CA-1097,P-97,Furniture,Tables,East,Illinois,1285.13,3,0.2,-96.9
+CA-1098,P-98,Technology,Machines,South,Illinois,1410.45,4,0.3,357.2
+CA-1099,P-99,Furniture,Bookcases,Central,New York,1054.71,2,0.0,-46.17
